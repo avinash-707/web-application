@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Study Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav><a href="index.html">Home</a><a href="subjects.html">Subjects</a><a href="tasks.html">Tasks</a><a href="about.html">About</a><a href="contact.html" aria-current="page">Contact</a></nav>
+  <main>
+    <h1>Contact</h1>
+    <form onsubmit="event.preventDefault(); document.getElementById('msg').textContent='Thanks. This demo does not send messages.'; this.reset();">
+      <label for="name">Name</label><input id="name" required>
+      <label for="message">Message</label><textarea id="message" rows="4" required></textarea>
+      <button>Check message</button>
+    </form>
+    <p id="msg" role="status"></p>
+  </main>
+</body>
+</html>
